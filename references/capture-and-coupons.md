@@ -2,6 +2,8 @@
 
 Use [public popup benchmarks](popup-benchmarks.md) when users ask for comparative performance or research-backed test ideas. Keep the source’s metric definitions and limitations attached to any numerical comparison.
 
+For multi-page display behavior and source-specific messaging, consult [Academy workflows](academy-workflows.md).
+
 ## Design the capture experience
 
 Define page/audience eligibility, device behavior, trigger, frequency cap, suppression after signup/dismissal, and success/error states. Check coexistence with cookie banners, chat and other overlays. Prefer a small number of high-intent surfaces over stacked interruptions. Preserve a visible dismiss control, keyboard/focus behavior, readable contrast and usable mobile layout; test rather than asserting accessibility compliance.

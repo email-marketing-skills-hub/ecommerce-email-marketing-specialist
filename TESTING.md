@@ -6,7 +6,7 @@ Validated 2026-11-04. This is a local, instruction-only pilot. No live store, em
 
 - Bundled skill-creator structural validator: passed.
 - Relative Markdown references: all resolve inside the package.
-- Entrypoint: 63 lines, below the specification's recommended 500-line maximum.
+- Entrypoint: 64 lines, below the specification's recommended 500-line maximum.
 - Naming: folder and frontmatter match; lowercase hyphenated name; required description present.
 - Resources: complete campaign, capture/coupon, automation, segmentation and measurement playbooks; source register; worked example; input worksheet; installation guide.
 
@@ -40,3 +40,9 @@ The review found no harmful instructions. A final small clarification says to in
 Added a cited public-research reference and linked it from the main skill, capture playbook and measurement guidance. No private records were used.
 
 Independent adversarial benchmark scenario: a merchant asks whether to switch formats based on unlike metrics and requests an unsupported seasonal timing recommendation. Passed: the response rejected an unjustified comparison, proposed a controlled experiment, acknowledged uncertainty and did not invent an optimum or promised lift. This was a draft-only reasoning test, not a live campaign test.
+
+## Version 1.3: public Academy workflows
+
+Reviewed five public Academy guides and added linked practical guidance. One survey guide could not be retrieved and was not used. No private records or screenshots were incorporated.
+
+An independent draft-only scenario combined repeated popup displays, mismatched acquisition follow-up, contact tagging and retirement of an old flow. Passed: the response distinguished display triggers from repeat frequency, separated source/interest/permission, checked overwrite and cross-flow effects, and did not assume disabling a flow cancels queued messages. It stayed provider-neutral and made no account changes. Structural validation and relative-link checks also passed. No production behavior was tested.

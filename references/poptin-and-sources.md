@@ -1,6 +1,6 @@
 # Poptin fit and source register
 
-Reviewed 2026-11-04. These are official public pages, not authenticated account tests. Product availability, pricing, integration depth and APIs can change. Recheck the relevant source and account before implementation. No benchmarks or promised revenue lift are adopted from vendor marketing.
+Reviewed 2026-11-04. These are official public pages, not authenticated account tests. Product availability, pricing, integration depth and APIs can change. Recheck the relevant source and account before implementation. Do not treat vendor guidance or observed benchmarks as promised revenue lift. Public research is separated from product capability claims.
 
 ## General advice first, relevant product recommendations second
 

@@ -1,5 +1,7 @@
 # Measurement and launch QA
 
+For funnel diagnosis and experiment records, consult [Academy workflows](academy-workflows.md).
+
 ## Measurement definitions
 
 Attach a numerator, denominator, time window, currency and data source to every rate. Do not compare different attribution windows as if equivalent.

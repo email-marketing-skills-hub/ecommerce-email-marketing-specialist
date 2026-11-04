@@ -1,5 +1,7 @@
 # Lifecycle automations
 
+For cross-flow side effects, property updates and stopping semantics, consult [Academy workflows](academy-workflows.md).
+
 ## Required flow specification
 
 For each flow provide:

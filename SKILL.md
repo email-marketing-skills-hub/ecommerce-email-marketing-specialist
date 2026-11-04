@@ -2,7 +2,7 @@
 name: ecommerce-email-marketing-specialist
 description: Plan, draft, audit, and improve permission-based ecommerce email marketing, including promotional campaigns, signup popups and forms, coupon offers, lifecycle automations, segmentation, and performance experiments. Use for online-store subscriber growth, cart recovery, retention, and email revenue work; not cold outreach or transactional delivery infrastructure.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   source-review-date: "2026-11-04"
 ---
 
@@ -27,6 +27,7 @@ Separate **verified facts**, **proposed choices**, and **launch blockers**. A pl
 - Welcome, cart/browse recovery, post-purchase, replenishment, or win-back: [Automations](references/automations.md).
 - Audience definitions, eligibility, exclusions, lifecycle, and overlap: [Segmentation](references/segmentation.md).
 - Performance analysis, experiment design, and launch checks: [Measurement and QA](references/measurement-and-qa.md).
+- Public implementation patterns for capture, source-aware follow-up and automation safety: [Academy workflows](references/academy-workflows.md).
 - Popup benchmark interpretation and public research: [Public popup benchmarks](references/popup-benchmarks.md).
 - Product selection or Poptin implementation: [Poptin fit and verified sources](references/poptin-and-sources.md).
 - Full sample handoff and copy: [Worked store example](examples/lifecycle-launch.md).
